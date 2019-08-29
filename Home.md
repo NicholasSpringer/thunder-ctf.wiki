@@ -4,4 +4,4 @@ Prerequisites for level development:
 * Understanding of [Google Deployment Manager fundamentals](https://cloud.google.com/deployment-manager/docs/fundamentals)
 * Understanding of Google Cloud REST APIs
 * Knowledge of any other topics related to the level being created
-** Most levels require [IAM](https://cloud.google.com/iam/docs/overview) usage
+  * Most levels require [IAM](https://cloud.google.com/iam/docs/overview) usage
