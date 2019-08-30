@@ -2,6 +2,7 @@
 A template for creating levels can be found at `levels/community/template`. When creating a level, we recommend copying and renaming the folder as a starting point.
 ## Level Path
 Levels are stored in the `thunder-ctf/core/levels/` directory, but each level should be part of a level package, which is a subfolder of the `levels` directory. The level is identified by its "level path," which is the relative path of the level folder from the `levels` directory. For the level displayed below, the level path is `thunder/a1openbucket`.
+
 ![](img/level-structure.png)
 
 ## Level Files
