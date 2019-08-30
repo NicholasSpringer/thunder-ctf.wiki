@@ -23,10 +23,10 @@ The setup in `thunder/a1openbucket` uses the Cloud Storage client API to upload 
 ```
 
 # Using cloudhelpers
-The Thunder CTF framework provides many useful functions for accessing and modifying cloud resources in its `cloudhelpers` package. The documentation is on the [Thunder CTF website](http://thunder-ctf.cloud/pydocs/framework/cloudhelpers/index.html).
+The Thunder CTF framework provides many useful functions for accessing and modifying cloud resources in its `framework.cloudhelpers` package. The documentation is on the [Thunder CTF website](http://thunder-ctf.cloud/pydocs/framework/cloudhelpers/index.html).
 
 # Using APIs to access cloud resources
-A list of APIs can be found on [Google's documentation](https://cloud.google.com/apis/docs/overview).
+A full list of APIs can be found on [Google's documentation](https://cloud.google.com/apis/docs/overview).
 ## Client APIs
 Some cloud services have client APIs that integrate directly in python. This includes Google Cloud Storage, as shown in the example above. 
 ## Using the API python client library
