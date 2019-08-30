@@ -7,9 +7,9 @@ Levels are stored in the `thunder-ctf/core/levels/` directory, but each level sh
 
 ## Level Files
 Each level folder should have these 3 files (the hints file is not absolutely mandatory) along with any other files that the level uses:
-- \[level-name].py (level python module)
-- \[level-name].yaml (level deployment configuration)
-- \[level-name].hints.html (level hint page content file)
+- `[level-name].py` (level python module)
+- `[level-name].yaml` (level deployment configuration)
+- `[level-name].hints.html` (level hint page content file)
 
 # Level Python Module
 The python module of a level must implement two functions: `create()` and `destroy()`.
