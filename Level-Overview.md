@@ -15,13 +15,13 @@ Each level folder should have these 3 files (the hints file is not absolutely ma
 The python module of a level must implement two functions: `create()` and `destroy()`.
 
 ## create()
-The `create()` function is called when the player runs:
-`python3 thunder.py create [level-name]`
+The `create()` function is called when the player runs:  
+`python3 thunder.py create [level-name]`  
 This function should set up everything necessary for the player to play the level. More detail on implementing this function can be found in the `Level Design` sections of this guide.
 
 ## destroy()
-The `destroy()` function is called when the level is active and the player runs:
-`python3 thunder.py destroy`
+The `destroy()` function is called when the level is active and the player runs:  
+`python3 thunder.py destroy`  
 This function should get rid of everything created by `create()` and reset the GCP project to its default state.
 Usually, all the function just deletes the start files it created and deletes the level deployment:
 ```python
