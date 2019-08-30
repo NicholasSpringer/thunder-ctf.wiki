@@ -41,7 +41,7 @@ resources:
 Most of the details of creating a deployment are abstracted away by the Thunder CTF framework, so all the level creator has to do is to run [`deployments.insert()`](http://thunder-ctf.cloud/pydocs/framework/cloudhelpers/deployments.html#framework.cloudhelpers.deployments.insert), which takes 4 arguments:
 
 ## level_path
-Relative path of the level from the `levels/` directory, as described in the [Level Overview](Level Overview.md) page of this guide.
+Relative path of the level from the `levels/` directory, as described in the [Level Overview](https://github.com/NicholasSpringer/thunder-ctf/wiki/Level-Overview) page of this guide.
 
 ## config_template_args
 Dictionary of arguments that will be used when rendering the top-level configuration as a Jinja template. If not supplied, the top-level configuration will not be rendered and instead will be used directly.
@@ -88,4 +88,5 @@ imports:
 
 ### Schema files for templates
 Schema files validate the usage of templates, and can also be helpful to users of the template by describing the properties the template requires. Schema files will automatically be used with templates if they are provided in a sibling directory to the templates called `schema`, and the schema files must also be titled `[template-name].schema`.
+
 ![](img/schema.png)

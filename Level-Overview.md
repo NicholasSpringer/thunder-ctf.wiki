@@ -15,13 +15,17 @@ Each level folder should have these 3 files (the hints file is not absolutely ma
 The python module of a level must implement two functions: `create()` and `destroy()`.
 
 ## create()
-The `create()` function is called when the player runs:  
-`python3 thunder.py create [level-name]`  
-This function should set up everything necessary for the player to play the level. More detail on implementing this function can be found in the `Level Design` sections of this guide.
+The `create()` function is called when the player runs:
+
+`python3 thunder.py create [level-name]`
+
+This function should set up everything necessary for the player to play the level. More detail on implementing this function can be found in the [Level Design](https://github.com/NicholasSpringer/thunder-ctf/wiki/Level-Design) sections of this guide.
 
 ## destroy()
-The `destroy()` function is called when the level is active and the player runs:  
-`python3 thunder.py destroy`  
+The `destroy()` function is called when the level is active and the player runs:
+
+`python3 thunder.py destroy`
+
 This function should get rid of everything created by `create()` and reset the GCP project to its default state.
 Usually, all the function just deletes the start files it created and deletes the level deployment:
 ```python
@@ -42,9 +46,13 @@ However, if the level creates anything that the deployment manager cannot delete
 Each level includes a YAML file for the top-level configuration of the level deployment, which specifies which Google Cloud resources should be deployed. For more information on the Deployment Manager and creating deployment configurations, see [Google's Documentation](https://cloud.google.com/deployment-manager/docs/fundamentals). More information on how the configuration should be implemented and used can be found on the `Deployment` page of this guide. 
 
 # Hints Page Content File
-The hints file is used to generate a hints HTML page like the ones found on thunder-ctf.cloud. The file contains multiple "blocks" of HTML, each of which are seperated by `\n---\n`. The first of these blocks is the "intro," which is displayed in the yellow hint box by default, and should include instructions on how to start the level. The last block is the "level writeup," which is displayed when the player clicks the "show level writeup" button, and should describe the concepts and context behind the level. The blocks between the first and last are the "hints" of the level, which should incrementally help the player solve the level.
+The hints file is used to generate a hints HTML page like the ones found on thunder-ctf.cloud. The file contains multiple "blocks" of HTML, each of which are seperated by:
+
+`\n---\n`
+
+The first of these blocks is the "intro," which is displayed in the yellow hint box by default, and should include instructions on how to start the level. The last block is the "level writeup," which is displayed when the player clicks the "show level writeup" button, and should describe the concepts and context behind the level. The blocks between the first and last are the "hints" of the level, which should incrementally help the player solve the level.
 The following hints content file generates [this page](thunder-ctf.cloud/community/template.html).
-#### core/levels/community/template/template.hints.html
+#### `core/levels/community/template/template.hints.html`
 ```html
 <h3>Setup:</h3>
 <p>Your virtual environment must be active to use thunder.py:</p>
@@ -60,8 +68,11 @@ The following hints content file generates [this page](thunder-ctf.cloud/communi
 <p>This is the writeup<p>
 ```
 To generate a hints page for your level, just create a \[level-name].hints.html file for your level, add your level to the level list:
+
 `python3 thunder.py add_levels [level-name]`
+
 and then generate the hints page:
+
 `python3 thunder.py generate_level_docs`
 
 # Other files
