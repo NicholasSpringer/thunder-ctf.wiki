@@ -52,7 +52,7 @@ The hints file is used to generate a hints HTML page like the ones found on thun
 
 The first of these blocks is the "intro," which is displayed in the yellow hint box by default, and should include instructions on how to start the level. The last block is the "level writeup," which is displayed when the player clicks the "show level writeup" button, and should describe the concepts and context behind the level. The blocks between the first and last are the "hints" of the level, which should incrementally help the player solve the level.
 The following hints content file generates [this page](thunder-ctf.cloud/community/template.html).
-#### `core/levels/community/template/template.hints.html`
+#### core/levels/community/template/template.hints.html
 ```html
 <h3>Setup:</h3>
 <p>Your virtual environment must be active to use thunder.py:</p>
